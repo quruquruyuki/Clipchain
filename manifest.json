@@ -1,6 +1,6 @@
 {
-  "name": "コピペ",
-  "short_name": "コピペ",
+  "name": "Clipchain",
+  "short_name": "Clipchain",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
