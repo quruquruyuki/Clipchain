@@ -697,7 +697,7 @@ $('#seqSteps').addEventListener('click', e => {
 $('#loginForm').addEventListener('submit', async e => {
   e.preventDefault(); $('#loginErr').textContent = '';
   const { data, error } = await sb.auth.signInWithPassword({ email: $('#email').value.trim(), password: $('#password').value });
-  if(error){ $('#loginErr').textContent = 'ログインできませんでした。メールアドレスとパスワードを確認してください'; return; }
+  if(error){ $('#loginErr').textContent = 'ログインできませんでした。メールアドレスとパスワードを確認してください'; window.Motion?.shake($('#loginErr').closest("form")||$('#loginErr').parentElement); return; }
   S.user = data.user; showApp();
 });
 
